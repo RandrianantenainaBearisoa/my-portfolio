@@ -57,6 +57,10 @@ import playIcon from './compos/playIcon.vue'
 import grafanaIcon from './compos/grafanaIcon.vue'
 import uvIcon from './compos/uvIcon.vue'
 import ubuntuIcon from './compos/ubuntuIcon.vue'
+import SupabaseIcon from './compos/supabaseIcon.vue'
+import QuasarIcon from './compos/quasarIcon.vue'
+import FirebaseIcon from './compos/firebaseIcon.vue'
+import pillowIcon from './compos/pillowIcon.vue'
 
 export {
   graduatedIcon,
@@ -118,4 +122,8 @@ export {
   grafanaIcon,
   uvIcon,
   ubuntuIcon,
+  SupabaseIcon,
+  QuasarIcon,
+  FirebaseIcon,
+  pillowIcon,
 }

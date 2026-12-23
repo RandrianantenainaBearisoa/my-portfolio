@@ -32,6 +32,9 @@ import {
   pandasIcon,
   numpyIcon,
   playIcon,
+  SupabaseIcon,
+  QuasarIcon,
+  FirebaseIcon,
 } from '../icons'
 import { typeTwoButton } from '../buttons'
 import i18n from '@/plugins/i18n'
@@ -269,6 +272,9 @@ export default {
         mlflow: markRaw(mlflowIcon),
         pandas: markRaw(pandasIcon),
         numpy: markRaw(numpyIcon),
+        supabase: markRaw(SupabaseIcon),
+        quasar: markRaw(QuasarIcon),
+        firebase: markRaw(FirebaseIcon),
       },
     }
   },

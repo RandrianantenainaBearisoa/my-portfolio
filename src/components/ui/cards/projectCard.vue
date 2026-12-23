@@ -18,6 +18,10 @@ import {
   typescriptIcon,
   jupyterIcon,
   dockerIcon,
+  langchainIcon,
+  langgraphIcon,
+  geminiIcon,
+  SupabaseIcon,
 } from '../icons'
 import projectModal from './projectModal.vue'
 </script>
@@ -34,7 +38,10 @@ import projectModal from './projectModal.vue'
       <hr />
 
       <template v-if="[...project.key_concepts].length > 0">
-        <template v-for="(concept, index) in [...project.key_concepts].slice(0,3)" :key="`concept_${index}`">
+        <template
+          v-for="(concept, index) in [...project.key_concepts].slice(0, 3)"
+          :key="`concept_${index}`"
+        >
           <p v-text="concept"></p>
         </template>
       </template>
@@ -105,6 +112,10 @@ export default {
         typescript: markRaw(typescriptIcon),
         jupyter: markRaw(jupyterIcon),
         docker: markRaw(dockerIcon),
+        langchain: markRaw(langchainIcon),
+        langgraph: markRaw(langgraphIcon),
+        gemini: markRaw(geminiIcon),
+        supabase: markRaw(SupabaseIcon),
       },
       isVisible: false,
     }
