@@ -449,7 +449,7 @@
           "Automatisation de contenu"
         ],
         "relevant_links": {
-          "github_repo": "https://github.com/RandrianantenainaBearisoa/veille-tech-agent",
+          "github_repo": ["https://github.com/RandrianantenainaBearisoa/veille-tech-agent", "https://github.com/RandrianantenainaBearisoa/veille-tech-admin"],
           "gitlab_repo": "",
           "live_demo_link": "",
           "video": {
