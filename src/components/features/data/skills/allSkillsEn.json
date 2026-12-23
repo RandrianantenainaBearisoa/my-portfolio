@@ -33,22 +33,6 @@
         "icon": "python"
       },
       {
-        "name": "Pandas",
-        "icon": "pandas"
-      },
-      {
-        "name": "Numpy",
-        "icon": "numpy"
-      },
-      {
-        "name": "scikit-learn",
-        "icon": "sklearn"
-      },
-      {
-        "name": "Jupyter Notebook",
-        "icon": "jupyter"
-      },
-      {
         "name": "LangChain",
         "icon": "langchain"
       },
@@ -57,30 +41,70 @@
         "icon": "langgraph"
       },
       {
-        "name": "MLflow",
-        "icon": "mlflow"
+        "name": "GeminiAI",
+        "icon": "gemini"
+      },
+      {
+        "name": "scikit-learn",
+        "icon": "sklearn"
+      },
+      {
+        "name": "Pandas",
+        "icon": "pandas"
+      },
+      {
+        "name": "Numpy",
+        "icon": "numpy"
       },
       {
         "name": "Ollama",
         "icon": "ollama"
       },
       {
+        "name": "Hugging Face Datasets",
+        "icon": "hugface"
+      },
+      {
+        "name": "MLflow",
+        "icon": "mlflow"
+      },
+      {
+        "name": "LangSmith",
+        "icon": "langsmith"
+      },
+      {
         "name": "Tavily",
         "icon": "tavily"
       },
       {
-        "name": "GeminiAI",
-        "icon": "gemini"
+        "name": "Jupyter Notebook",
+        "icon": "jupyter"
       },
       {
-        "name": "Hugging Face Datasets",
-        "icon": "hugface"
+        "name": "Trafilatura",
+        "icon": "trafilatura"
+      },
+      {
+        "name": "Feedparser",
+        "icon": "feedparser"
       }
     ],
     "Backend": [
       {
         "name": "FastAPI",
         "icon": "fastapi"
+      },
+      {
+        "name": "Supabase",
+        "icon": "supabase"
+      },
+      {
+        "name": "Firebase",
+        "icon": "firebase"
+      },
+      {
+        "name": "Pillow",
+        "icon": "pillow"
       },
       {
         "name": "PHP",
@@ -101,16 +125,20 @@
         "icon": "sql"
       },
       {
+        "name": "PostgreSQL/pgvector",
+        "icon": "postgre"
+      },
+      {
+        "name": "SQLModel",
+        "icon": "sqlmodel"
+      },
+      {
         "name": "MySQL",
         "icon": "mysql"
       },
       {
         "name": "SQLite",
         "icon": "sqlite"
-      },
-      {
-        "name": "PostgreSQL/pgvector",
-        "icon": "postgre"
       }
     ],
     "Tools": [
@@ -133,6 +161,10 @@
       {
         "name": "UV",
         "icon": "uv"
+      },
+      {
+        "name": "Pytest",
+        "icon": "pytest"
       },
       {
         "name": "npm",
@@ -191,20 +223,8 @@
         "icon": "vue"
       },
       {
-        "name": "Bootstrap",
-        "icon": "bootstrap"
-      },
-      {
-        "name": "Tailwind",
-        "icon": "tailwind"
-      },
-      {
-        "name": "SCSS",
-        "icon": "scss"
-      },
-      {
-        "name": "Livewire",
-        "icon": "livewire"
+        "name": "Quasar",
+        "icon": "quasar"
       },
       {
         "name": "Pinia",
@@ -213,28 +233,48 @@
       {
         "name": "PrimeVue",
         "icon": "primevue"
+      },
+      {
+        "name": "Tailwind",
+        "icon": "tailwind"
+      },
+      {
+        "name": "Bootstrap",
+        "icon": "bootstrap"
+      },
+      {
+        "name": "SCSS",
+        "icon": "scss"
+      },
+      {
+        "name": "Livewire",
+        "icon": "livewire"
       }
     ],
     "Applied_Competencies": [
       {
-        "name": "Data Engineering",
-        "icon": "python"
+        "name": "AI Applications",
+        "icon": "langchain"
+      },
+      {
+        "name": "AI Agents & LLM Automation",
+        "icon": "langgraph"
       },
       {
         "name": "Machine Learning",
         "icon": "sklearn"
       },
       {
-        "name": "AI Applications",
-        "icon": "langchain"
-      },
-      {
-        "name": "Web Development",
-        "icon": "fastapi"
+        "name": "Data Engineering",
+        "icon": "python"
       },
       {
         "name": "Deployment & Monitoring",
         "icon": "docker"
+      },
+      {
+        "name": "Web Development",
+        "icon": "fastapi"
       }
     ]
   }

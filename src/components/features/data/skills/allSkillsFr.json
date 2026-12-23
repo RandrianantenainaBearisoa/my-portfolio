@@ -27,26 +27,10 @@
     "Gestion du stress"
   ],
   "hard_skills": {
-    "IA_et_Données": [
+    "AI & Data": [
       {
         "name": "Python",
         "icon": "python"
-      },
-      {
-        "name": "Pandas",
-        "icon": "pandas"
-      },
-      {
-        "name": "Numpy",
-        "icon": "numpy"
-      },
-      {
-        "name": "scikit-learn",
-        "icon": "sklearn"
-      },
-      {
-        "name": "Jupyter Notebook",
-        "icon": "jupyter"
       },
       {
         "name": "LangChain",
@@ -57,30 +41,70 @@
         "icon": "langgraph"
       },
       {
-        "name": "MLflow",
-        "icon": "mlflow"
+        "name": "GeminiAI",
+        "icon": "gemini"
+      },
+      {
+        "name": "scikit-learn",
+        "icon": "sklearn"
+      },
+      {
+        "name": "Pandas",
+        "icon": "pandas"
+      },
+      {
+        "name": "Numpy",
+        "icon": "numpy"
       },
       {
         "name": "Ollama",
         "icon": "ollama"
       },
       {
+        "name": "Hugging Face Datasets",
+        "icon": "hugface"
+      },
+      {
+        "name": "MLflow",
+        "icon": "mlflow"
+      },
+      {
+        "name": "LangSmith",
+        "icon": "langsmith"
+      },
+      {
         "name": "Tavily",
         "icon": "tavily"
       },
       {
-        "name": "GeminiAI",
-        "icon": "gemini"
+        "name": "Jupyter Notebook",
+        "icon": "jupyter"
       },
       {
-        "name": "Hugging Face Datasets",
-        "icon": "hugface"
+        "name": "Trafilatura",
+        "icon": "trafilatura"
+      },
+      {
+        "name": "Feedparser",
+        "icon": "feedparser"
       }
     ],
     "Backend": [
       {
         "name": "FastAPI",
         "icon": "fastapi"
+      },
+      {
+        "name": "Supabase",
+        "icon": "supabase"
+      },
+      {
+        "name": "Firebase",
+        "icon": "firebase"
+      },
+      {
+        "name": "Pillow",
+        "icon": "pillow"
       },
       {
         "name": "PHP",
@@ -95,10 +119,18 @@
         "icon": "simcy"
       }
     ],
-    "Base_de_Données": [
+    "Database": [
       {
         "name": "SQL",
         "icon": "sql"
+      },
+      {
+        "name": "PostgreSQL/pgvector",
+        "icon": "postgre"
+      },
+      {
+        "name": "SQLModel",
+        "icon": "sqlmodel"
       },
       {
         "name": "MySQL",
@@ -107,13 +139,9 @@
       {
         "name": "SQLite",
         "icon": "sqlite"
-      },
-      {
-        "name": "PostgreSQL/pgvector",
-        "icon": "postgre"
       }
     ],
-    "Outils": [
+    "Tools": [
       {
         "name": "Git",
         "icon": "git"
@@ -133,6 +161,10 @@
       {
         "name": "UV",
         "icon": "uv"
+      },
+      {
+        "name": "Pytest",
+        "icon": "pytest"
       },
       {
         "name": "npm",
@@ -191,20 +223,8 @@
         "icon": "vue"
       },
       {
-        "name": "Bootstrap",
-        "icon": "bootstrap"
-      },
-      {
-        "name": "Tailwind",
-        "icon": "tailwind"
-      },
-      {
-        "name": "SCSS",
-        "icon": "scss"
-      },
-      {
-        "name": "Livewire",
-        "icon": "livewire"
+        "name": "Quasar",
+        "icon": "quasar"
       },
       {
         "name": "Pinia",
@@ -213,28 +233,48 @@
       {
         "name": "PrimeVue",
         "icon": "primevue"
+      },
+      {
+        "name": "Tailwind",
+        "icon": "tailwind"
+      },
+      {
+        "name": "Bootstrap",
+        "icon": "bootstrap"
+      },
+      {
+        "name": "SCSS",
+        "icon": "scss"
+      },
+      {
+        "name": "Livewire",
+        "icon": "livewire"
       }
     ],
-    "Compétences_appliquées": [
+    "Compétences_Appliquées": [
       {
-        "name": "Ingénierie des données",
-        "icon": "python"
+        "name": "Applications IA",
+        "icon": "langchain"
+      },
+      {
+        "name": "Agents IA & automatisation LLM",
+        "icon": "langgraph"
       },
       {
         "name": "Machine Learning",
         "icon": "sklearn"
       },
       {
-        "name": "Applications d'IA",
-        "icon": "langchain"
+        "name": "Ingénierie des données",
+        "icon": "python"
+      },
+      {
+        "name": "Déploiement & supervision",
+        "icon": "docker"
       },
       {
         "name": "Développement Web",
         "icon": "fastapi"
-      },
-      {
-        "name": "Déploiement et monitoring",
-        "icon": "docker"
       }
     ]
   }
