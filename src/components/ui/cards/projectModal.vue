@@ -32,6 +32,9 @@ import {
   pandasIcon,
   numpyIcon,
   playIcon,
+  SupabaseIcon,
+  QuasarIcon,
+  FirebaseIcon,
 } from '../icons'
 import { typeTwoButton } from '../buttons'
 import i18n from '@/plugins/i18n'
@@ -191,18 +194,40 @@ import { videoModal } from '.'
         </template>
         <template v-else>
           <template v-if="project.relevant_links.github_repo !== ''">
-            <type-two-button :url="project.relevant_links.github_repo">
-              <div class="pseudo-button">
-                <githubIcon fill="#ffffff" />
-              </div>
-            </type-two-button>
+            <template v-if="Array.isArray(project.relevant_links.github_repo)">
+              <template v-for="repo in project.relevant_links.github_repo">
+                <type-two-button :url="repo">
+                  <div class="pseudo-button">
+                    <githubIcon fill="#ffffff" />
+                  </div>
+                </type-two-button>
+              </template>
+            </template>
+            <template v-else>
+              <type-two-button :url="project.relevant_links.github_repo">
+                <div class="pseudo-button">
+                  <githubIcon fill="#ffffff" />
+                </div>
+              </type-two-button>
+            </template>
           </template>
           <template v-if="project.relevant_links.gitlab_repo !== ''">
-            <type-two-button :url="project.relevant_links.gitlab_repo">
-              <div class="pseudo-button">
-                <gitlabIcon />
-              </div>
-            </type-two-button>
+            <template v-if="Array.isArray(project.relevant_links.gitlab_repo)">
+              <template v-for="repo in project.relevant_links.gitlab_repo">
+                <type-two-button :url="repo">
+                  <div class="pseudo-button">
+                    <gitlabIcon />
+                  </div>
+                </type-two-button>
+              </template>
+            </template>
+            <template v-else>
+              <type-two-button :url="project.relevant_links.gitlab_repo">
+                <div class="pseudo-button">
+                  <gitlabIcon />
+                </div>
+              </type-two-button>
+            </template>
           </template>
           <template v-if="project.relevant_links.live_demo_link !== ''">
             <type-two-button :url="project.relevant_links.live_demo_link">
@@ -269,6 +294,9 @@ export default {
         mlflow: markRaw(mlflowIcon),
         pandas: markRaw(pandasIcon),
         numpy: markRaw(numpyIcon),
+        supabase: markRaw(SupabaseIcon),
+        quasar: markRaw(QuasarIcon),
+        firebase: markRaw(FirebaseIcon),
       },
     }
   },

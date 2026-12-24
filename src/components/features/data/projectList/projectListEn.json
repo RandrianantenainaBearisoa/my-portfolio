@@ -293,8 +293,184 @@
     ]
   },
   "ia_ml": {
-    "title": "IA et Données",
+    "title": "AI & Data, Task Automation",
     "list": [
+      {
+        "project_title": "Veille Tech Agent",
+        "entity": {
+          "name": "",
+          "link": ""
+        },
+        "team": "1",
+        "role_and_responsibilities": {
+          "roles": [
+            "AI Engineer",
+            "Data Engineer",
+            "Full-Stack Developer"
+          ],
+          "key_tasks": [
+            "News collection and preparation",
+            "Content creation by the AI agent",
+            "Human review on mobile",
+            "Publishing to LinkedIn"
+          ]
+        },
+        "project_context": {
+          "overall_objective": "Semi-automated tech watch system that turns news from RSS feeds into LinkedIn posts written in French, with human approval in a mobile app before anything goes live.",
+          "project_type": "Personal project"
+        },
+        "initial_problem_challenge": "Keeping a LinkedIn profile regularly supplied with relevant tech news, without duplicates, while staying in control of what gets published.",
+        "approach_and_process": {
+          "methodology": [],
+          "technos": [
+            {
+              "name": "Python",
+              "icon": "python"
+            },
+            {
+              "name": "LangChain",
+              "icon": "langchain"
+            },
+            {
+              "name": "LangGraph",
+              "icon": "langgraph"
+            },
+            {
+              "name": "Supabase",
+              "icon": "supabase"
+            },
+            {
+              "name": "GeminiAI",
+              "icon": "gemini"
+            },
+            {
+              "name": "PostgreSQL",
+              "icon": "postgre"
+            },
+            {
+              "name": "Vue.js",
+              "icon": "vue"
+            },
+            {
+              "name": "Quasar",
+              "icon": "quasar"
+            },
+            {
+              "name": "TypeScript",
+              "icon": "typescript"
+            },
+            {
+              "name": "Firebase",
+              "icon": "firebase"
+            },
+            {
+              "name": "GitHub Actions",
+              "icon": "gaction"
+            }
+          ],
+          "project_lifecycle": [
+            {
+              "order": 1,
+              "stage": "News collection and preparation",
+              "description": "A cron job starts the agent on a GitHub Actions runner. News items are fetched from configured RSS feeds, then filtered, transformed and formatted using deterministic rules.",
+              "applied_concepts": [
+                "ETL pipelines",
+                "Deterministic heuristics",
+                "Task scheduling"
+              ],
+              "stack_and_tools": [
+                "Python",
+                "Feedparser",
+                "Trafilatura",
+                "GitHub Actions"
+              ]
+            },
+            {
+              "order": 2,
+              "stage": "Content creation by the AI agent",
+              "description": "A LangGraph state graph prioritizes topics, discards duplicates against past posts and writes summaries in French. Visuals are generated, data is saved to Supabase and a notification is sent.",
+              "applied_concepts": [
+                "Agent workflows",
+                "Structured LLM outputs",
+                "Semantic deduplication",
+                "Image generation"
+              ],
+              "stack_and_tools": [
+                "LangChain",
+                "LangGraph",
+                "Google Gemini",
+                "Pillow",
+                "PostgreSQL",
+                "SQLModel",
+                "Supabase Storage",
+                "Firebase"
+              ]
+            },
+            {
+              "order": 3,
+              "stage": "Human review on mobile",
+              "description": "In the mobile app, each post is approved or rejected, then publishing is triggered. The app relies directly on Supabase authentication, API, policies and functions.",
+              "applied_concepts": [
+                "Human-in-the-loop",
+                "Authentication",
+                "Row Level Security",
+                "Push notifications"
+              ],
+              "stack_and_tools": [
+                "Vue.js",
+                "Quasar",
+                "TypeScript",
+                "Supabase",
+                "Firebase Cloud Messaging"
+              ]
+            },
+            {
+              "order": 4,
+              "stage": "Publishing to LinkedIn",
+              "description": "A Supabase function starts a script on GitHub Actions, with no LLM calls. It prepares the caption and PDF carousel, publishes the document, adds the sources as a comment and confirms with a notification.",
+              "applied_concepts": [
+                "Event-driven automation",
+                "API integration",
+                "PDF generation"
+              ],
+              "stack_and_tools": [
+                "Python",
+                "Supabase",
+                "GitHub Actions",
+                "LinkedIn API",
+                "Firebase"
+              ]
+            }
+          ]
+        },
+        "key_concepts": [
+          "AI agent",
+          "Human-in-the-loop",
+          "Content automation"
+        ],
+        "relevant_links": {
+          "github_repo": ["https://github.com/RandrianantenainaBearisoa/veille-tech-agent", "https://github.com/RandrianantenainaBearisoa/veille-tech-admin"],
+          "gitlab_repo": "",
+          "live_demo_link": "",
+          "video": {
+            "label": "Demo video",
+            "path": "veille_tech_demo",
+            "lang": "Demo video in French."
+          }
+        },
+        "data_sources": [
+          {
+            "id": "1",
+            "name": "Tech news RSS feeds",
+            "organization": "",
+            "platform": "",
+            "url": "",
+            "format": "rss",
+            "description": "Feeds configured by topic: AI, cybersecurity, software, web development, DevOps and IoT.",
+            "scope": ""
+          }
+        ]
+      },
       {
         "project_title": "Condor",
         "entity": {

@@ -293,8 +293,184 @@
     ]
   },
   "ia_ml": {
-    "title": "IA et Données",
+    "title": "IA & Données, Automatisation de tâche",
     "list": [
+      {
+        "project_title": "Veille Tech Agent",
+        "entity": {
+          "name": "",
+          "link": ""
+        },
+        "team": "1",
+        "role_and_responsibilities": {
+          "roles": [
+            "Ingénieur IA",
+            "Ingénieur de données",
+            "Développeur FullStack"
+          ],
+          "key_tasks": [
+            "Collecte et préparation des actualités",
+            "Création de contenu par l'agent IA",
+            "Validation humaine sur mobile",
+            "Publication sur LinkedIn"
+          ]
+        },
+        "project_context": {
+          "overall_objective": "Système semi-automatisé de veille technologique qui transforme des actualités issues de flux RSS en publications LinkedIn en français, avec une validation humaine sur application mobile avant toute mise en ligne.",
+          "project_type": "Projet personnel"
+        },
+        "initial_problem_challenge": "Alimenter régulièrement un profil LinkedIn avec de l'actualité technique pertinente, sans doublons, tout en gardant le contrôle sur ce qui est publié.",
+        "approach_and_process": {
+          "methodology": [],
+          "technos": [
+            {
+              "name": "Python",
+              "icon": "python"
+            },
+            {
+              "name": "LangChain",
+              "icon": "langchain"
+            },
+            {
+              "name": "LangGraph",
+              "icon": "langgraph"
+            },
+            {
+              "name": "Supabase",
+              "icon": "supabase"
+            },
+            {
+              "name": "GeminiAI",
+              "icon": "gemini"
+            },
+            {
+              "name": "PostgreSQL",
+              "icon": "postgre"
+            },
+            {
+              "name": "Vue.js",
+              "icon": "vue"
+            },
+            {
+              "name": "Quasar",
+              "icon": "quasar"
+            },
+            {
+              "name": "TypeScript",
+              "icon": "typescript"
+            },
+            {
+              "name": "Firebase",
+              "icon": "firebase"
+            },
+            {
+              "name": "GitHub Actions",
+              "icon": "gaction"
+            }
+          ],
+          "project_lifecycle": [
+            {
+              "order": 1,
+              "stage": "Collecte et préparation des actualités",
+              "description": "Un cron déclenche l'agent sur un runner GitHub Actions. Les actualités sont récupérées depuis des flux RSS configurés, puis filtrées, transformées et formatées selon des règles déterministes.",
+              "applied_concepts": [
+                "Pipelines ETL",
+                "Heuristiques déterministes",
+                "Planification des tâches"
+              ],
+              "stack_and_tools": [
+                "Python",
+                "Feedparser",
+                "Trafilatura",
+                "GitHub Actions"
+              ]
+            },
+            {
+              "order": 2,
+              "stage": "Création de contenu par l'agent IA",
+              "description": "Un graphe d'état LangGraph priorise les sujets, écarte les doublons avec l'historique et rédige des résumés en français. Les visuels sont générés, les données enregistrées dans Supabase et une notification est envoyée.",
+              "applied_concepts": [
+                "Workflows d'agents",
+                "Sorties structurées de LLM",
+                "Déduplication sémantique",
+                "Génération d'images"
+              ],
+              "stack_and_tools": [
+                "LangChain",
+                "LangGraph",
+                "Google Gemini",
+                "Pillow",
+                "PostgreSQL",
+                "SQLModel",
+                "Supabase Storage",
+                "Firebase"
+              ]
+            },
+            {
+              "order": 3,
+              "stage": "Validation humaine sur mobile",
+              "description": "Depuis l'application mobile, chaque post est validé ou rejeté, puis la publication est déclenchée. L'application s'appuie directement sur l'authentification, l'API, les policies et les fonctions de Supabase.",
+              "applied_concepts": [
+                "Human-in-the-loop",
+                "Authentification",
+                "Row Level Security",
+                "Notifications push"
+              ],
+              "stack_and_tools": [
+                "Vue.js",
+                "Quasar",
+                "TypeScript",
+                "Supabase",
+                "Firebase Cloud Messaging"
+              ]
+            },
+            {
+              "order": 4,
+              "stage": "Publication sur LinkedIn",
+              "description": "Une fonction Supabase lance un script sur GitHub Actions, sans appel à un LLM. Il prépare la légende et le carrousel PDF, publie le document, ajoute les sources en commentaire puis confirme par notification.",
+              "applied_concepts": [
+                "Automatisation événementielle",
+                "Intégration d'API",
+                "Génération de PDF"
+              ],
+              "stack_and_tools": [
+                "Python",
+                "Supabase",
+                "GitHub Actions",
+                "LinkedIn API",
+                "Firebase"
+              ]
+            }
+          ]
+        },
+        "key_concepts": [
+          "Agent IA",
+          "Human-in-the-loop",
+          "Automatisation de contenu"
+        ],
+        "relevant_links": {
+          "github_repo": ["https://github.com/RandrianantenainaBearisoa/veille-tech-agent", "https://github.com/RandrianantenainaBearisoa/veille-tech-admin"],
+          "gitlab_repo": "",
+          "live_demo_link": "",
+          "video": {
+            "label": "Vidéo de démo",
+            "path": "veille_tech_demo",
+            "lang": "Vidéo de démonstration en Français."
+          }
+        },
+        "data_sources": [
+          {
+            "id": "1",
+            "name": "Flux RSS d'actualité technique",
+            "organization": "",
+            "platform": "",
+            "url": "",
+            "format": "rss",
+            "description": "Flux configurés par thème : IA, cybersécurité, logiciel, développement web, DevOps et IoT.",
+            "scope": ""
+          }
+        ]
+      },
       {
         "project_title": "Condor",
         "entity": {

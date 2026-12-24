@@ -57,6 +57,15 @@ import playIcon from './compos/playIcon.vue'
 import grafanaIcon from './compos/grafanaIcon.vue'
 import uvIcon from './compos/uvIcon.vue'
 import ubuntuIcon from './compos/ubuntuIcon.vue'
+import SupabaseIcon from './compos/supabaseIcon.vue'
+import QuasarIcon from './compos/quasarIcon.vue'
+import FirebaseIcon from './compos/firebaseIcon.vue'
+import pillowIcon from './compos/pillowIcon.vue'
+import langsmithIcon from './compos/langsmithIcon.vue'
+import trafilaturaIcon from './compos/trafilaturaIcon.vue'
+import feedparserIcon from './compos/feedparserIcon.vue'
+import sqlmodelIcon from './compos/sqlmodelIcon.vue'
+import pytestIcon from './compos/pytestIcon.vue'
 
 export {
   graduatedIcon,
@@ -118,4 +127,13 @@ export {
   grafanaIcon,
   uvIcon,
   ubuntuIcon,
+  SupabaseIcon,
+  QuasarIcon,
+  FirebaseIcon,
+  pillowIcon,
+  langsmithIcon,
+  trafilaturaIcon,
+  feedparserIcon,
+  sqlmodelIcon,
+  pytestIcon
 }

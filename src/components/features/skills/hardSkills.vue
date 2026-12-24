@@ -47,6 +47,15 @@ import {
   grafanaIcon,
   uvIcon,
   ubuntuIcon,
+  pillowIcon,
+  langsmithIcon,
+  trafilaturaIcon,
+  feedparserIcon,
+  SupabaseIcon,
+  FirebaseIcon,
+  sqlmodelIcon,
+  QuasarIcon,
+  pytestIcon,
 } from '@/components/ui/icons'
 import i18n from '@/plugins/i18n'
 </script>
@@ -124,6 +133,15 @@ export default {
         grafana: markRaw(grafanaIcon),
         uv: markRaw(uvIcon),
         ubuntu: markRaw(ubuntuIcon),
+        pillow: markRaw(pillowIcon),
+        langsmith: markRaw(langsmithIcon),
+        trafilatura: markRaw(trafilaturaIcon),
+        feedparser: markRaw(feedparserIcon),
+        supabase: markRaw(SupabaseIcon),
+        firebase: markRaw(FirebaseIcon),
+        sqlmodel: markRaw(sqlmodelIcon),
+        quasar: markRaw(QuasarIcon),
+        pytest: markRaw(pytestIcon),
       },
     }
   },
