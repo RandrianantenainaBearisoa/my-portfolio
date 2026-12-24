@@ -1,39 +1,16 @@
-# vue-project
+# Portfolio — Bearisoa Randrianantenaina
 
-This template should help get you started developing with Vue 3 in Vite.
+AI/ML Engineer Junior | Python · LLM & Agents · MLOps
 
-## Recommended IDE Setup
+Ce dépôt contient le code de mon portfolio. Mon parcours, mes compétences et mes projets (avec leurs vidéos de démonstration) sont présentés directement sur le site.
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+**Voir le portfolio :** [bearisoa4randria.netlify.app](https://bearisoa4randria.netlify.app/)
 
-## Type Support for `.vue` Imports in TS
+## Utilisation
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+Projet personnel. © 2026 Bearisoa Randrianantenaina, tous droits réservés. Merci de ne pas copier ni réutiliser le code, les textes ou les médias sans mon autorisation.
 
-## Customize configuration
+## Contact
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+- GitHub : [RandrianantenainaBearisoa](https://github.com/RandrianantenainaBearisoa)
+- LinkedIn : [Randrianantenaina Bearisoa](https://www.linkedin.com/in/bearisoa-randrianantenaina)
