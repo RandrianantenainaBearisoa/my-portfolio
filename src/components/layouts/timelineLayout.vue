@@ -56,7 +56,7 @@ export default {
   overflow: auto;
   scrollbar-width: thin;
   scrollbar-color: #add8e67c #add8e600;
-  background-color: #243748e6;
+  background-color: var(--bg2-color);
   border: solid 1px #141f29e6;
   border-radius: 10px;
   position: relative;
@@ -64,7 +64,7 @@ export default {
 
   &:hover {
     transform: scale(0.99);
-    background-color: #24374875;
+    background-color: var(--bg2-color-hover);
     border: solid 1px #ffffff;
     transition: 1s;
   }

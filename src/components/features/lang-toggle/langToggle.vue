@@ -52,9 +52,12 @@ export default {
   left: 0;
   border-radius: 500px;
   display: flex;
-  background: #243748;
-  background: radial-gradient(circle, #243748e6 0%, #4b749fed 100%);
+  background: var(--bg0-color);
   cursor: pointer;
+  
+  &:hover {
+  background: var(--bg2-color);
+  }
 
   div {
     width: 20px;

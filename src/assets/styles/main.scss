@@ -1,7 +1,16 @@
 body {
   width: 100vw;
-  background: #243748;
-  background: linear-gradient(180deg, #243748e6 0%, #4b749fed 100%);
+  --bg0-color: #243748;
+
+  background: var(--bg0-color);  
+
+  --bg1-color-01:#0f1224;
+  --bg1-color-02:#243748;
+
+  background: linear-gradient(180deg, var(--bg1-color-01) 0%, var(--bg1-color-02) 100%);
+
+  --bg2-color:#090b17bd;
+  --bg2-color-hover:#090b17d8;
 
   color: white;
   display: flex;
