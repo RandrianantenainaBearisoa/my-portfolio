@@ -16,7 +16,7 @@ const progress_bar_height = 5
       <div class="progress-bar">
         <progess-bar-custom
           :progress="language.listen"
-          color="#4b749fed"
+          color="var(--lang-color-01)"
           :height="progress_bar_height"
         ></progess-bar-custom>
       </div>
@@ -27,7 +27,7 @@ const progress_bar_height = 5
       <div class="progress-bar">
         <progess-bar-custom
           :progress="language.read"
-          color="#4b749fed"
+          color="var(--lang-color-01)"
           :height="progress_bar_height"
         ></progess-bar-custom>
       </div>
@@ -38,7 +38,7 @@ const progress_bar_height = 5
       <div class="progress-bar">
         <progess-bar-custom
           :progress="language.write"
-          color="#4b749fed"
+          color="var(--lang-color-01)"
           :height="progress_bar_height"
         ></progess-bar-custom>
       </div>
@@ -73,7 +73,7 @@ export default {
   border: solid;
   border-radius: 10px;
   background-color: #ffffff;
-  color: #4b749fed;
+  color: var(--lang-color-01);
 
   .title {
     width: 100%;
@@ -85,7 +85,7 @@ export default {
     width: 80%;
     margin: 3px auto;
     border: none;
-    border-top: 1px solid #4b749fed;
+    border-top: 1px solid var(--lang-color-01);
   }
 
   .progessbar-container {

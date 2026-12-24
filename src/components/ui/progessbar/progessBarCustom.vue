@@ -26,7 +26,7 @@ export default defineComponent({
     },
     color: {
       type: String,
-      default: '#42b983',
+      default: 'var(--lang-color-01)',
     },
     backgroundColor: {
       type: String,
