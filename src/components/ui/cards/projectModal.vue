@@ -310,7 +310,7 @@ export default {
 
 <style scoped>
 fieldset {
-  /* border-color: #ff00006e; */
+  border: solid 1px;
   border-color: currentColor;
   border-radius: 20px;
 
