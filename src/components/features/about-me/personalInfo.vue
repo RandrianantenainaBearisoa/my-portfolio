@@ -85,7 +85,7 @@ export default {
   .info-card {
     width: 320px;
     height: 350px;
-    background-color: #243748e6;
+    background-color: var(--bg2-color);
     border-radius: 10px;
     padding: 10px;
     transition: 500ms ease-in-out;
@@ -104,7 +104,7 @@ export default {
     }
 
     &:hover {
-      background-color: #243748c5;
+      background-color: var(--bg2-color-hover);
       transform: scale(0.97);
       transition: 500ms;
 

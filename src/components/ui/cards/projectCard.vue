@@ -158,12 +158,12 @@ export default {
       background-color: #e0e8ef;
       border-style: solid;
       border-width: 2px 2px 2px 2px;
-      border-color: rgba(255, 255, 255, 0.333);
+      border-color: #ffffff55;
       transform: translate(0px, 0px) rotate(0deg);
       transition: 0.2s;
       box-shadow:
-        -4px -2px 10px 0px #ffffff,
-        4px 2px 10px 0px #5f9de77a;
+        -2px -1px 5px 0px #ffffff,
+        2px 1px 5px 0px #5f9de77a;
     }
 
     hr {
@@ -180,7 +180,7 @@ export default {
       font-size: small;
       margin: 5px;
       padding: 1px;
-      border: solid 1px #4d5f77;
+      border: solid 1px;
       border-radius: 5px;
     }
 

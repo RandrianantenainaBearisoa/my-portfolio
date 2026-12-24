@@ -310,7 +310,8 @@ export default {
 
 <style scoped>
 fieldset {
-  border-color: #ffffff6e;
+  border: solid 1px;
+  border-color: currentColor;
   border-radius: 20px;
 
   & > legend {

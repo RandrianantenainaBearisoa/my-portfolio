@@ -58,15 +58,15 @@
       &.active {
         border-radius: 10px;
         font-size: 18px;
-        text-shadow: 2px 2px 4px lightblue;
-        box-shadow: 0px 0px 15px 5px lightblue;
+        text-shadow: 1px 1px 1px lightblue;
+        box-shadow: 0px 0px 7px 2px lightblue;
         transition: 1s;
-
+        
         &:hover {
           border-radius: 10px;
           font-size: 18px;
-          text-shadow: 2px 2px 4px lightblue;
-          box-shadow: 0px 0px 15px 5px lightblue;
+          text-shadow: 1px 1px 1px lightblue;
+          box-shadow: 0px 0px 3px 1px lightblue;
         }
       }
 
